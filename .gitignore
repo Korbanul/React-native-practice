@@ -41,6 +41,39 @@ node_modules/
 npm-debug.log
 yarn-error.log
 
+
+# #------------------------------------------------------------------------------------
+# # Dependencies
+# node_modules/
+
+# # Android
+# .gradle/
+# build/
+# android/app/build/
+# android/.gradle/
+# *.keystore
+# !debug.keystore
+
+# # iOS
+# ios/Pods/
+# ios/build/
+# ios/DerivedData/
+# *.moved-aside
+
+# # Local environment / Secrets
+# .env
+# .env.local
+
+# # Ruby / Bundler
+# .bundle/
+# vendor/bundle/
+
+# # Editor / OS files
+# .DS_Store
+# .vscode/
+# .idea/
+#---------------------------------------------------------------------------------------------------
+
 # fastlane
 #
 # It is recommended to not store the screenshots in the git repo. Instead, use fastlane to re-generate the
